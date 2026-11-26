@@ -1,0 +1,6 @@
+{
+  "name": "State-Level Achievement Survey – Class 8",
+  "description": "Official front page and survey access portal for the State-Level Achievement Survey – Class 8 for the current academic year.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
