@@ -5,12 +5,13 @@
 
 import {ArrowUpRight} from 'lucide-react';
 import {useState} from 'react';
+import examBackdrop from './assets/images/tn_student_exam_backdrop_1795682956773.jpg';
 import {DriveLogo} from './components/DriveLogo';
 
 const LOGO_FILE_ID = '1o1FtjdOxFel6Fx1_v50_kC830BFdxXD4';
 const EXAM_PORTAL_URL =
   'https://script.google.com/macros/s/AKfycbx_JodCjIVJIaE-QLv9La4qL56QXy8zKCME8CnvwLhM5CsZidfE-a3cJKfNh5hvjgFo/exec';
-const EXAM_BACKGROUND_SRC = '/src/assets/images/tn_student_exam_backdrop_1795682956773.jpg';
+const EXAM_BACKGROUND_SRC = examBackdrop;
 
 export default function App() {
   const [bgFailed, setBgFailed] = useState(false);
