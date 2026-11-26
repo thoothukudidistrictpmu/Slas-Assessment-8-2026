@@ -51,7 +51,7 @@ export default function App() {
         </p>
 
         <h1 className="max-w-3xl font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-white text-balance drop-shadow-sm sm:text-5xl lg:text-6xl leading-[1.12]">
-          State-Level Achievement Survey – Class 8
+          State-Level Achievement Survey 2026 – Class 8
         </h1>
 
         <div className="mt-8 sm:mt-10">

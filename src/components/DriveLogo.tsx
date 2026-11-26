@@ -7,7 +7,7 @@ interface DriveLogoProps {
 
 export function DriveLogo({
   fileId,
-  alt = 'State-Level Achievement Survey – Class 8 Official Logo',
+  alt = 'State-Level Achievement Survey 2026 – Class 8 Official Logo',
 }: DriveLogoProps) {
   const candidateUrls = [
     `https://lh3.googleusercontent.com/d/${fileId}`,
